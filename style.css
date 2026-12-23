@@ -105,15 +105,11 @@ h1 {
 }
 
 .store-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-  padding: 12px 20px;
-  border-radius: 999px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  font-weight: 500;
+  display: inline-block;
+}
+
+.store-badge img {
+  display: block;
 }
 
 /* Show only the phone: the image's top 28% holds a marketing headline */
